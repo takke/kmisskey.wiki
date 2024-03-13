@@ -3,7 +3,8 @@ Welcome to the kmisskey wiki!
 # ブランチまとめ
 
 - main: ZonePane開発用のメインブランチ
-- upstream_master: [https://github.com/uakihir0/kmisskey] に同期するブランチ
+- upstream_master: https://github.com/uakihir0/kmisskey に同期するブランチ
+- add_registry_methods: i/registry 関連のメソッドを追加するブランチ。Object(Any)の対策が必要なので保留。
 
 
 # 作業メモ
